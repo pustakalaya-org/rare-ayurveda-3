@@ -1,0 +1,573 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-3/rare-ayurveda-3/lib-b21950180-text/appendix-xy.html">
+<link rel="prev" href="appendix-xiv.html">
+<link rel="next" href="appendix-xvi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8cafa124eb"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX XY. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-xy_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX XY.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">On certain endemic skin and other diseases of India and hot climates generally (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-certain-endemic-skin-and-other-diskases.html" class="md-nav__link">
+<span class="md-ellipsis">
+ON CERTAIN ENDEMIC SKIN AND OTHER DISKASES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-most-noble-the-marquis-of-salisbury-k-t.html" class="md-nav__link">
+<span class="md-ellipsis">
+TO THE MOST NOBLE / THE MARQUIS OF SALISBURY, K.T.,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-certain-endemic-skin-and-other-diseases-of-india-and-hot.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ON CERTAIN ENDEMIC SKIN AND OTHER DISEASES / OF INDIA AND HOT CLIMATES GENERALLY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="c-on-frambgisia-or-yaws.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. (C)—ON FRAMBGISIA OR YAWS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="d-delhi-sore-biskra-crete-and-aleppo.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. (D..—DELHI SORE, BISKRA, CRETE, AND ALEPPO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="f-on-fibroma.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. (F)—ON FIBROMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="g-on-ainhum.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. (G.)—ON AINHUM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="h-on-elephantiasis-arabum-or-bucnemia.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. (H.)—ON ELEPHANTIASIS ARABUM OR BUCNEMIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="1-on-fungus-foot-of-india-or-mycetoma.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. (1..—ON FUNGUS FOOT OF INDIA; OR MYCETOMA,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="j-leprosy.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. (J.) —LEPROSY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="k-leucoderma.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. (K.)—LEUCODERMA,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="l-on-ringworm-of-hot-climates-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. (L.)—ON RINGWORM OF HOT CLIMATES AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="m-on-malabar-itch.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. (M.)—ON MALABAR ITCH.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="n-pityriasis-versicolor.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. (N.)—PITYRIASIS VERSICOLOR.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pellagra.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PELLAGRA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-l.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX | L
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-117.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX 117.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="delhi-sore.html" class="md-nav__link">
+<span class="md-ellipsis">
+DELHI SORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-yi.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX YI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-vh.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VH.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aep-een-de-kk-rs.html" class="md-nav__link">
+<span class="md-ellipsis">
+AEP EEN DE Kk RS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-4x.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX 4X.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-al.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX AL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-all.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX All.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XIV,
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX XY.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-xy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX XY.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-xy_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XY.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVI.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-xy_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XY.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-xy">APPENDIX XY.<a class="headerlink" href="#appendix-xy" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-xy_1">APPENDIX XY.<a class="headerlink" href="#appendix-xy_1" title="Permanent link">&para;</a></h2>
+<p>BPECIAL REPORT BY</p>
+<p>H. VANDYEKE CARTER, MD., F,R.C.5.</p>
+<p>SUMMARY OF PELLAGEA, The results of my own inquiries (recorded below) are mostly negative, and I had intended to append a résumé of other observations in order to supplement them; but since opinion, even in Italy itself, is still much divided on the subjects of the nature and causes of = Se pe pellagra, it may be better to withhold indecisive details. So far as I learn, the needed evidence of pathological anatomy is yet wanting, though Visconti has (as he informed me) found degeneration attended with the presence of amyloid corpuscles in the medulla oblongata, and likewise the spinal cord in cases where the nervous symptoms were marked, yet neither symptoms nor organic changes are invariable. Meningitis is occasionally found ; the viscera of the chest seem to be free from implication ; atrophy, and even ulceration, in the small intestines are common ; fatty degeneration of the liver has been found; atrophy of the rete malpighiana of the skin occurring in irregular spots has been noticed. I am not aware, however, that there is either a distinct deposit or special morbid lesion characteristic of pellagra. That this disease is essentially a cachexia seemed to me evident, and the instance of another absolute cachexia, or even of leprosy itself, induces me to suppose that some definite morbid influence and consequent lesion will be hereafter found in association with the pellagrous cachexia, As to the possible causes of the malady, it cannot be demonstrated that the ordinary moulds attacking the maize, or perhaps other grain, do really affect the human frame after the manner evident in this disease. Briefly, results are discordant. Nor do I notice any marked similarity between the complaint under notice and the symptoms produced by ergotized grain and by certain fabaceous plants, as the lathyrus sativa and L. cicera. Yet clearly pellagra is not due to poverty or misery alone; nor can a combination of ordinary deteriorating influences be imagined to he sufficient to cause so specialized a malady. As to treatment, the use of pre-ventive measures is unusually well indicated; yet the malady is said to be increasing in Italy, Advice or even remonstrance have no effect upon many minds, and the peasantry of Norway, Italy, and India agree in alike unheeding caution. Perhaps legal restriction may before long come in aid of enforced education as a temporary substitute of the latter. So far as India is concerned, the uselessness of even downright experience, when confronted with custom, conyenience, or profit, is sufficiently well illustrated by the remarks of Dr, Irving, respecting an analogous instance—that, namely, of paralysis following the use of “ Kessaree dal” (Ind. Ann., No. XIII., 1860) :—* It is curious that people who know the effects of eating the dal still continue to use it, and no attempts were made by them to substitute other grain in the fields.” I have below observed on the importance of these topics with reference to a country like India, and conclude with a quotation from a late Italian writer on the subject of these remarks—Professor Lombroso—who points out that, “in the barracks of Paris in 1831, in the Belgian prisons in 1846, in British India (described by Malcolmson, of Madras), and again in the Crimea in 1855, there were observed peculiar congestions of the extremities, associated with nervous symptoms, traceable to the use of damaged bread stuffs. On the moming of September 15th I made my first visit to the «Qspedale Maggiore” of Milan. This well-known establishment is of vast size, solid construction, and of some architectural pretensions it comprises departments embracing all the several classes of ailments, and has a large medical staff. A wide and profitable field of study, including the malarious or paludal fevers, is here presented ; but my attention was necessarily limited to the subject under inquiry. Spring and early summer being the time of year when pellagra makes its first onset and also its periodical returns, I was unable to see the malady in these stages, but [ learnt that at the season named, certain of the hospital wards which are set apart for the purpose, are filled with patients from the districts around Milan who come for treatment. A sum of money, given by a benevolent individual, is devoted towards carrying out the plan of treating pellagra by repeated baths of cold water, conjoined with an ample and nourishing dict. Patients are mostly adults; they commonly obtain relief in the course of ten to twenty days, and then return to their homes. Some of them attend for several successive years, and are again and again “ cured ;” but as they as regularly revert to the same locality of residence and the same diet and mode of life as before, their complaint not only returns year by year, but gradually becomes continuous, and is finally fixed for life, In this confirmed stage the malady is sufficiently interesting to the physician, and I therefore subjoin brief notes of some cases which I examined with the aid of an obliging Italian house-physician who was acquainted with the French language: afterwards I will add a brief suey of other information respecting pellagra, which I was able to collect :</p>
+<p>Cases of Pellagra noted in the Ospedale Maggiore, Milan,</p>
+<p>18th September, 1874. 1. A woman, aged forty-seven; a peasant from Low Lombardy, married, and has had four children, none of whom are pellagrous. No hereditary taint. Duration of the disease one year ; this began with continuous diarrheea, attended with some pain in the abdomen; then followed desquamation of the cuticle on the back of the hands, with a little swelling, and soon afterwards cedema of ve yet cameon. She has always been at her home until she came into the ogpital. in the case-book her symptoms are entered as diarrhwa, anemia, desquamution, and smarting of back of hands. There is no loss of tactile sensation or of muscular strength in the hands; the skin on the dorsum of the hands looks a little shrivelled or atrophied ; but this appearance is not very decided. here is no enlargement or tenderness of the ar nerves at the elbows, and the absorbent glands in the arm-pit are not to be felt. She has had no fever at any time; zig isa thin, pale woman, who looks badly nourished. 2. A woman, aged forty-six; comes from Low Lombardy; a widow; her father or mother have not had this disease, nor have any of her four children. She is a pale, sallow-looking womun, and is not very thin. The disease began eight months since with pain in the abdomen, but not any diarrhea. There was a dryness of the skin of the back of the hands, but no eruption or desquamation; some mdema of the feet was present, and she had some fever at the time. There is not at present any trace of eruption on the hands, or loss of feeling in me skin ; the glands in the axilla are not enlarged. Her mental faculties are rood. In this case the usual mode of onset of the disease seems to have been absent, as there was neither diarrhea nor local erythema. 3. A woman, aged seventy-six; native of Low Lombardy; she had had ten children, some of whom are dead, and the rest are healthy. She has been in hospital before now with the same symptoms; every summer she has diarrhma, but there isno account of erythema on the hands, etc. The disease is of very long duration, and she cannot say how long she has suffered. At present she has been in hospital for about six months; she is very thin and wizened. The symptoms on late admission we entered as pains in the head, with vertigo; lungs are sound; heart's action not quite regular; has pains in the abdomen and diarrhoza ; there issome desquamation of the skin of the forearm, with very doubtful diminution of sensation in the hands. 4. A man, aged thirty-six; peasant, from Low Lombardy; seems to be tolerably well-nourished, though pale; and is sufficiently intelligent. Not married ; has been in hospital before, and once was insane for a time. He has always suffered from gastric symptoms since he was young. The disease first appeared five years ago; knows of. no hereditary predisposition. ‘ he present, attack began four months since; he had vertigo, gastric derange-</p>
+<p>PELLAGRA. 281 ment, with diarrhea, and some slight fever. At the first commencement of the malady there was a little erythema on the hands, but there is no trace of such now, and sensation seems to be quite perfect there. ‘The lymphatic glands in the axilla and groin are not enlarged; he never had syphilis. 5. A man, aged fifty-three; peasant, from Low Lombardy; a large bloated man, who looks very stupid. Pupils natural; no sign of facial paralysis. His nts are dead~ his children are well, and one is now twenty-two years old. The disease began twenty years ago; every year he has desquamation of the hands and diarrhea. At present there is no unusual appearance of * the hands, except that they are, perhaps, a little shrivelled; there is no loss of feeling in. them. He is suffering from dropsy of the belly, for which he has come into hospital. 6. A man, aged forty-two; peasant, from Low Lombardy. Is in tolerable condition, but looks very anwmic. Neither of his parents had pellagra; his children are healthy. Six years ago he first came to hospital, and since then he has had attacks of diarrhma, but no other severe symptoms. .At the present time he has been ill for two months with diarrhea, erythema, and desquamation of the skin at the back of the hands, where now the integument looks a little thinned ; there is edema of the feet. Sensation is unimpaired in the hands, and the absorbent glands in the axilla and groin are not enlarged. Pupils of the eyes somewhat dilated ; no loss of intelligence. States that at the beginning of the disease he had fever, but has not had any since. 7. Aman, aged seventy-one; comes from Low Lombardy. He looks in very poor health, but is quite intelligent; pupils natural. The disease began three years ago. Hehas three children, who are well. He has always suffered from vertigo, which was constant, and also, at intervals, from diarrhoea, in both winter and summer. Has never had marked cerebral symptoms in the left hand; there is possibly some impairment of sensation. On the right thumb is a boil, also on the back of the hand and forearm; the boils arise spontaneously, and there are some excoriations at the back of the elbow. There is not any atrophy or loss of sensation in the hands. 8. A man, aged thirty; three years ill. Is a peasant, from Low Lombardy has a stupid look, and does not speak freely. ie tag come into the hospital for diarrhcea ; there is no local sign of disease in the hands. 9. An adult man; cretin; has long been in hospital, having first come for pans in the abdomen and diarrhea. There is nothing to be seen in the hands ere. 10. A man, aged seventy-seven, imbecile and melancholic; his father is stated to have died of pellagra, and in the family there has been another affected with the disease. Has now been ill for five months, and the head symptoms began with a sudden fit whilst he was im the fields, and since then he has become gradually worse. ll. A man, reputed to be eighty-seven years of age; has the aspect of a patient with acute mania. Is a peasant, and comesfrom Low Lombardy. This is the first time he has been in hospital, which he entered three months ago; previously he had pellagra. _12. A man, aged sixty; has been in hospital one and a-half years. Is Idiotic, and is subject to spasms, like those of opisthotonos, and lasting some hours. ‘There is nothing to be seen in thé hands, where sensation persists. 13. A man, aged fifty-five; a peasant, from High Lombardy, and affected wah pellagra. Is now under the influence of furious delirium, and has become ngrerous, _ 4, A man, aged thirty-five; a peasant, from Low Lombardy. Though insane, is tolerably quiet; was in hospital previously, and last year came for the “baths.” This year he entered about six months ago (April); there was then desquamation of the hands, but at present there is nothing abnormal to be seen. His father was pellagrous, 15. A bay Fades ony ee te iis bee in hospital before now, and then recovered. presen en here one year, with mental there is nothing particular to see. pe ee: Near to him was another insane patient, also entered as pellagra. 16. A man, aged fifty-seven; was here in the year 1871, and more recent! was admitted with intense depression of mind and body. Has used the col baths and is now somewhat better. Sensation is good in the hands; there are no enlarged glands, nor any eruption. The preceding notes have reference chiefly to those points in pellagra which might be comparable with signs of leprosy ; and as thus viewed, there are noticeable the absence of a confirmed eruption on the skin, of permanent nerve-lesion and its effects, also of glandular enlargements. There is here less evidence of defective nutrition of the body than would be seen in old-standing cases of leprosy. ‘The occurrence of early dyspeptic symptoms, and the supervention of visceral lesion are common features, bub again the peculiar tendency to mental derangement which is shown by pellagra is not a character of the leprous disease. It would be desirable to supplement these brief remarks by description of pellagra in its early stages, and for that purpose a visit to Milan in the spring and summer seasons of the year becomes necessary. From supplementary sources of information I gather that “ pellagra” isa malady occurring amongst the poorer class of peasants who inhabit certain parts of North Italy, etc.,and who make habitual and almost exclusive use of a diet consisting of “maize” flour, in a more or less damaged state ; the other conditions of life being hard work in a hot and malarious climate, with but few arrangements and many sanitary drawbacks. Perhaps in this vegetarian diet, often of unsound grain, this exposure to the sun and malaria, and this defective sanitation, a sort of parallel may be drawn between the Indian ryot and the Italian peasant; and the idea may be entertained so far us it serves to stimulate comparative inquiries into their common condition and resulting states. Pellagra has been termed “ elephantiasis Ttalica,” on account of an occasional thickening of the skin of the face or extremities, which is the consequence of repeated erythematous attacks; but no modern author has ventured, that I know of, to seriously compare pellagra with leprosy. Nor can such a comparison be now made; yet, having considered this subject with some care, I will offer a few additional remarks. The Italian malady (it is seen in other countries than Italy) is originally quite a seasonal complaint, and it advances by recurrent attacks, also seasonal in their character until, that is, the whole system becomes affected (or infected). It is not attended (so far as I can learn) with an invariable or specific skin-eruption; the local nerve-lesion (if any) is very slight; the complaint ends in mental derangement not unfrequently ; ati first it is curable. Tn these respects pellagra is unlike lepra. On the other hand, the two diseases are alike in the following features: the face, back of hands and feet are the seat of special irritation (and the same parts are affected i some more clearly parasitic maladies) ; the nervous system 1s implicated in both; both maladies induce a cachectic condition of the body, which is attended with visceral disease ; confirmed stages of both are incurable. Each is looked upon, I may add, as a “mal de mistre,” or as attributable to the use of</p>
+<p>PELLAGRA. aR unsound food. It is at least noteworthy that local anzesthesia has been seen in pellagra, thus one author (Hameau, Thése de Paris, 1853) affirms that “the patient may lose his shoes off his feet, or burn or hurt his hand with knowing it:” what is seen in leprosy, and what is the corresponding nerve-lesion, is sufficiently well known ; but with regard to pellagra I could not, in a brief search, find that minute necropsies of a like kind had ever been made. In both the two complaints, it may well be said that ordinary “autopsies do not throw any certain light upon them,” yet that specially-conducted examination would be as elucidating in pellagra as it has proved in lepra, I cannot doubt. A physician thoroughly acquainted with the one malady would be best qualified, I think, for searching into the other. On the whole, one might infer that the antagonism of leprosy and pellagra is essentially not so considerable as at first sight would appear. The marked periodicity of symptoms in pellagra may be connected with the natural season of development of a parasite ; nay, surmise has gone further, for I find in the work of Professor Rivolta, of Pisa, Dei Parassiti Vegetali, etc.,” Turin, 1873, p. 420, the following passage: “Although the experiments of Professor Lussanna show that wstilago maydisis nota poison, they do not demonstrate that certain spores of microphyta in their more simple form, may not be a factor of a cutaneous malady primarily limited to the skin, and afterwards becoming general and affecting internal organs.” Here is clear allusion to a view of the chronic infection theory applied to pellagra (as it has been to leprosy), and if I should add that not perhaps by skin alone, but by mucous membrane of alimentary canal or lung, etc., infecting spores may find an entry into the system, a gleam of light will be cast where illumination is much needed; and I conclude with the remark that, as the study of leprosy has been rendered both interesting and profitable, by aid of the hypothesis referred to, so may the study of pellagra become equally facilitated and encouraged. The symptoms of lepra and pellagra are not invariably the same, and this may be due to varying kind, amount or development of the imfecting organism (hypothetically granted), as well as to idiosynerasy of its host, etc. The question of contagion would have to be considered afresh, and also that of hereditary transmission, in the light of the views now suggested. There is a widely-known complaint of the natives of India, which is called “burning of the feet.” Now, the same symptom, sometimes in a very marked degree and attended with nocturnal exacerbations, is noticed in pellagra; and I am not the first to draw attention to the possible analogy which this remarkable phenomenon may indicate, as existing between the causes and nature of the two complaints indicated. Whether or not the not rare mental disturbances seen amongst Hindus are connected with the persistent use of unsound grain, is a question which may here be asked, whilst the subject of pellagrous dementia is being referred to. I cannot venture upon a reply, and must now bring these remarks to an end, with the final observation that the influence of damaged grain upon health is a subject particularly concerning a highly vegetarian people. Having above alluded to the occurrence in pellagra of staining of the skin, which is comparable to the same symptom in Addison's disease, I! may just add that there are some other points of similarity between the two diseases. ‘Thus, in both, the anwmia is marked and spontaneous ; it is persistent, and finally fatal, but there is not, strictly speaking, a want of nutrition of the frame. In Addison’s disease the nervous symptoms sometimes predominate ; they are not essential to pellagra, but an intercurrent complaint may carry off the patient in both maladies, I did not learn that the supra-renal capsules have been specially examined here, and cannot, therefore, pursue an analogy which may not prove to be baseless when more fully tested. Treatment of Pellagra.—I was assured that, in its beginnings, this disease can be cured by, lst, the use of baths or cold effusion; 2nd, removal of the patient to a healthier locality than his home; 3rd, altering the diet from one of maize to more nutritious substances ; 4th, by inculeating hygienic precepts, etc. etc. So well is this understood that pellagra no longer, in some places, disqualifies a recruit from joming thearmy. The list of obsovanda is, however, a wide one, and will seldom be obeyed. The natives of India, like those of Italy, will eat in their own family spoilt grain which will not sell in the market, and which would, perhaps, kill the fowls if given to them. This fact has been positively ascertained, and it and the like are sufficiently indicative. Norge.—Since the preceding passages were written I have found the following remarks in a work lately received from England : “ Rech. nouy. sur la Pellagre, par Bouchard.” 1862, Paris. “11 n’y a qu'une maladie qu’on pourrait, dans l'ensemble, confondre avec la pellagre, cest la maladie bronzée d’Addison. Plus on étudie V’érythéme pellagroux, plus on arrive a trouver dans cette affection une sorte de specificite. I semble qu'il y est 14 autre chose que la rougeur; &amp; coup stir, il s'y méle une teinte particulitre produite par une altérdtion profonde du pigment. Il ya, d’autre part, une analogie éloignce mais réelle, entre la cachexie de la pellagre et celle de Ja maladie bronzée, et il ne serait pas impossible que les deux maladies eussent ¢t¢ confondues par quelques observateurs. En tout cas, il reste &amp; rechercher, ainsi que me le faisait recemment remarquer M. Chavanne, 4 qui nous deyons un excellent travail sur la maladie d’Addison, si dans la pellagre pareillement les capsules surrénales ne seraient pas altcrees.” (M. Rollet de Lyons.) The author briefly points out the differences in the character of the bronzing in the two cases, and he elsewhere (p. 108) remarks: “Mais, je dois le dire, j'ai peu de foi dans Tavenir de cette derniére hypothése, l'autopsie m’ayant démontré l'intégrité des capsules surrénales dans trois cas ot j/avais vu cette coloration trosmanifeste.” ex On turning to the chapter on the morbid anatomy of this singular disease, I find extremely few details of a precise nature, and would still insist upon the line of research indicated in my previous remarks.</p>
+<p><em>Scan pages 381–387 of the <a href="https://wellcomecollection.org/works/q3t2hqx7">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-xiv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX XIV,">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX XIV,
+</div>
+</div>
+</a>
+<a href="appendix-xvi.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX XVI.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX XVI.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
